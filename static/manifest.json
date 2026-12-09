@@ -1,0 +1,14 @@
+{
+    "name": "TooDoo",
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#1d4f4b",
+    "icons": [  
+      {
+        "src": "icon.png",
+        "type": "image/png",
+        "sizes": "512x512"
+      }
+    ]
+  }
+  
